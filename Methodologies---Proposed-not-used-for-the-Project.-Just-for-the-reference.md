@@ -3,8 +3,7 @@
 #This research is conducted by reading several published papers. After reading the articles, we concluded that the original protocol is not effective for the blackhole attack. Thus, our hypothesis is to find a new algorithm that improves the security of AODV in terms of mitigating blackhole attacks; we will test our hypothesis using simulation tools such as the NS2 simulator and Ubuntu Linux.
 
 #Flowchart:
-
-
+![Flowchart](https://github.com/hirenThakor95/Modified-AODV-to-mitigate-black-hole-in-MANETS/blob/main/flowchart.png)
 
 #The proposed methodology is based on the behaviour of malicious nodes in the network.  We will use a very stable node in the MANETs to find a malicious node; we can call this node” IDS node.” The IDS node needs to be created in the network, which is the node inside the network. The IDS node is the node that is maximum stable and cannot change its location frequently. The IDS node starts creating each node's profile; the IDS node will sense its adjacent node, and information of its adjacent node is stored. The stored information contains the packet type, whether it sends control packet or data packet, the data rate of sending packets(CBR or VBR), threshold values. When the network throughput is reduced to threshold values, then the IDS node compares the previous profile of each node with the current profile. The node which has a mismatched profile will be detected as malicious nodes from the network.
 
